@@ -1,1 +1,1 @@
-https://nec-conclude-unwrap-reviewer.trycloudflare.com
+https://api.trycloudflare.com
