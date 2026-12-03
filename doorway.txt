@@ -1,1 +1,1 @@
-https://stevens-frequency-lance-margin.trycloudflare.com
+https://api.trycloudflare.com
