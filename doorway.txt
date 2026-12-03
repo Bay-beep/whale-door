@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://bean-doug-average-anywhere.trycloudflare.com
