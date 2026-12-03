@@ -1,1 +1,1 @@
-https://gba-midlands-outcomes-church.trycloudflare.com
+https://api.trycloudflare.com
