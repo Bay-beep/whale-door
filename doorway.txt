@@ -1,1 +1,1 @@
-https://activity-posters-comment-vsnet.trycloudflare.com
+https://api.trycloudflare.com
