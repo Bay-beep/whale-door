@@ -1,1 +1,1 @@
-https://prizes-greeting-killing-gif.trycloudflare.com
+https://api.trycloudflare.com
