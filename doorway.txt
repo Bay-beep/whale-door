@@ -1,1 +1,1 @@
-https://ignored-holiday-farm-accurately.trycloudflare.com
+https://api.trycloudflare.com
