@@ -1,1 +1,1 @@
-https://breach-wireless-calcium-solid.trycloudflare.com
+https://api.trycloudflare.com
