@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://consent-sentence-calculated-salmon.trycloudflare.com
